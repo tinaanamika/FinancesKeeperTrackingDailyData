@@ -1,1 +1,1 @@
-Corecții de erori, îmbunătățiri de performanță, localizare a metadatelor
+Corecții de erori
